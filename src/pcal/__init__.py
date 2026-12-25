@@ -1,0 +1,8 @@
+from importlib.metadata import PackageNotFoundError, version
+
+__all__ = ["__version__"]
+
+try:
+    __version__ = version("pcal")
+except PackageNotFoundError:
+    __version__ = "0.1.2"
